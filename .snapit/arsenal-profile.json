@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "campaign": "ARSENAL / CYBER OPS",
+  "callsign": "book-to-skill",
+  "classification": "Python",
+  "glyph": "⚡",
+  "monogram": "BT",
+  "palette": {
+    "id": "ice",
+    "accent": "#52E7F2",
+    "name": "Ice Protocol"
+  },
+  "source": {
+    "fullName": "virgiliojr94/book-to-skill",
+    "url": "https://github.com/virgiliojr94/book-to-skill",
+    "license": "MIT"
+  },
+  "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
+}
